@@ -151,10 +151,10 @@ function finish(answer) {
   const accepted = answer === "yes";
 
   creditsAnswer.textContent = accepted
-    ? "Missão aceita. A tripulação deve se apresentar no cinema — a pipoca será negociada no local."
+    ? "Missão aceita. A tripulação deve se apresentar no cinema, a pipoca será negociada no local."
     : "Missão recusada. Sem climão e sem tragédia grega: a amizade continua aprovada pela crítica.";
   postCredit.textContent = accepted
-    ? "Cena pós-créditos: combinar quem guarda os ingressos."
+    ? "Cena pós-créditos: procurar por comida."
     : "Cena pós-créditos: o botão ‘não’ pede desculpas pelo comportamento.";
   theEnd.textContent = accepted ? "CONTINUA…" : "FIM (SEM DRAMA)";
   showScene("credits");
