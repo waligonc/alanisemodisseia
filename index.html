@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Um convite cinematográfico e nada dramático para Alanis Otaciano."
+    />
+    <meta name="theme-color" content="#08090c" />
+    <title>Sessão especial para Alanis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <main class="experience">
+      <section class="scene scene--intro is-active" id="intro" aria-labelledby="intro-title">
+        <div class="projector-beam" aria-hidden="true"></div>
+        <div class="intro-copy">
+          <p class="eyebrow reveal reveal--1">Uma produção sem orçamento apresenta</p>
+          <h1 id="intro-title" class="intro-title reveal reveal--2">
+            <span>Alanis Otaciano</span>
+            <small>em</small>
+            A missão de quinta-feira
+          </h1>
+          <p class="intro-subtitle reveal reveal--3">
+            Baseado em eventos que ainda podem acontecer.
+          </p>
+          <button class="cinema-button reveal reveal--4" id="start-button" type="button">
+            <span>▶</span> Rodar o trailer
+          </button>
+        </div>
+        <p class="sound-note">Som imaginário em Dolby Atmos</p>
+      </section>
+
+      <section class="scene scene--countdown" id="countdown" aria-label="Contagem regressiva">
+        <div class="countdown-frame" aria-hidden="true">
+          <div class="countdown-lines"></div>
+          <span id="countdown-number">3</span>
+        </div>
+      </section>
+
+      <section class="scene scene--invite" id="invite" aria-labelledby="invite-title">
+        <div class="stars" aria-hidden="true"></div>
+
+        <div class="tulip-cluster tulip-cluster--left" aria-hidden="true">
+          <svg viewBox="0 0 180 260" role="img">
+            <path class="stem" d="M89 248C96 189 80 143 94 87" />
+            <path class="leaf" d="M89 197C54 177 36 154 39 130C66 143 82 163 89 197Z" />
+            <path class="leaf" d="M91 176C119 151 140 148 151 153C137 178 116 190 91 198Z" />
+            <path class="petal petal--one" d="M94 94C60 90 49 63 59 30C80 38 91 52 94 70C99 48 112 30 130 19C145 51 132 85 94 94Z" />
+            <path class="petal petal--two" d="M94 94C72 82 71 51 94 22C117 51 116 82 94 94Z" />
+          </svg>
+        </div>
+
+        <div class="invite-layout">
+          <header class="invite-heading">
+            <p class="eyebrow">Convite oficial · classificação: amizade</p>
+            <h2 id="invite-title">UMA PEQUENA<br /><em>ODISSEIA</em></h2>
+            <p class="tagline">Sem monstros marinhos. Provavelmente.</p>
+          </header>
+
+          <article class="ticket-wrap" aria-label="Ingresso para o filme A Odisseia">
+            <div class="ticket" id="ticket">
+              <div class="ticket-main">
+                <div class="ticket-topline">
+                  <span>UCI</span>
+                  <span>SESSÃO ESPECIAL</span>
+                  <span>2026</span>
+                </div>
+                <p class="ticket-admit">ENTRADA AUTORIZADA PARA</p>
+                <h3>ALANIS OTACIANO</h3>
+                <div class="ticket-film">
+                  <span>Filme</span>
+                  <strong>A ODISSEIA</strong>
+                </div>
+                <div class="ticket-details">
+                  <div>
+                    <span>DATA</span>
+                    <strong>16 JUL</strong>
+                    <small>QUINTA-FEIRA</small>
+                  </div>
+                  <div>
+                    <span>HORÁRIO</span>
+                    <strong>20:40</strong>
+                    <small>SEM ATRASO GREGO</small>
+                  </div>
+                  <div>
+                    <span>LOCAL</span>
+                    <strong>UCI</strong>
+                    <small>SHOPPING NEW YORK</small>
+                  </div>
+                </div>
+                <p class="ticket-fineprint">
+                  Válido para uma aventura, comentários durante os trailers e divisão diplomática da pipoca.
+                </p>
+              </div>
+              <div class="ticket-stub">
+                <span class="stub-label">ADMIT ONE</span>
+                <div class="barcode" aria-hidden="true"></div>
+                <strong>20:40</strong>
+                <span>16·07·26</span>
+                <span class="seat">POLTRONA: A COMBINAR</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="proposal">
+            <p>
+              Depois de consultar o oráculo, o calendário e a programação do cinema,
+              resta uma pergunta de altíssima complexidade narrativa:
+            </p>
+            <h3>Topa ir ao cinema?</h3>
+
+            <div class="decision-zone" id="decision-zone">
+              <button class="choice choice--yes" id="yes-button" type="button">
+                Sim, partiu Odisseia
+              </button>
+              <button class="choice choice--no" id="no-button" type="button">
+                Não
+              </button>
+            </div>
+            <p class="reaction" id="reaction" role="status" aria-live="polite">
+              Escolha com sabedoria. Homero está observando.
+            </p>
+          </div>
+        </div>
+
+        <div class="tulip-cluster tulip-cluster--right" aria-hidden="true">
+          <svg viewBox="0 0 180 260" role="img">
+            <path class="stem" d="M89 248C96 189 80 143 94 87" />
+            <path class="leaf" d="M89 197C54 177 36 154 39 130C66 143 82 163 89 197Z" />
+            <path class="leaf" d="M91 176C119 151 140 148 151 153C137 178 116 190 91 198Z" />
+            <path class="petal petal--one" d="M94 94C60 90 49 63 59 30C80 38 91 52 94 70C99 48 112 30 130 19C145 51 132 85 94 94Z" />
+            <path class="petal petal--two" d="M94 94C72 82 71 51 94 22C117 51 116 82 94 94Z" />
+          </svg>
+        </div>
+      </section>
+
+      <section class="scene scene--credits" id="credits" aria-labelledby="credits-title">
+        <div class="curtain curtain--left" aria-hidden="true"></div>
+        <div class="curtain curtain--right" aria-hidden="true"></div>
+        <div class="petal-rain" id="petal-rain" aria-hidden="true"></div>
+        <div class="credits-roll" id="credits-roll">
+          <p class="eyebrow">A produção informa</p>
+          <h2 id="credits-title">RESPOSTA REGISTRADA</h2>
+          <p class="credits-answer" id="credits-answer"></p>
+          <div class="credit-block">
+            <span>ESTRELANDO</span>
+            <strong>ALANIS OTACIANO</strong>
+          </div>
+          <div class="credit-block">
+            <span>FILME</span>
+            <strong>A ODISSEIA</strong>
+          </div>
+          <div class="credit-block">
+            <span>QUANDO A AVENTURA COMEÇA</span>
+            <strong>QUINTA · 16 JUL · 20H40</strong>
+          </div>
+          <div class="credit-block">
+            <span>LOCAÇÃO</span>
+            <strong>UCI SHOPPING NEW YORK</strong>
+          </div>
+          <div class="credit-block small-credit">
+            <span>DIREÇÃO</span>
+            <strong>Uma agenda surpreendentemente organizada</strong>
+          </div>
+          <div class="credit-block small-credit">
+            <span>EFEITOS ESPECIAIS</span>
+            <strong>Um botão com sérios problemas de compromisso</strong>
+          </div>
+          <div class="credit-block small-credit">
+            <span>PARTICIPAÇÃO ESPECIAL</span>
+            <strong>As tulipas 🌷</strong>
+          </div>
+          <p class="the-end" id="the-end">FIM</p>
+          <p class="post-credit" id="post-credit"></p>
+          <button class="replay-button" id="replay-button" type="button">↻ Ver de novo</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
